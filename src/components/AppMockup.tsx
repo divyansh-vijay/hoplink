@@ -30,22 +30,6 @@ const AppMockup = () => {
               <p className="text-sm text-gray-600">Connected: 3 devices</p>
             </div>
 
-            {/* Connection Nodes */}
-            <div className="relative mb-8">
-              <div className="flex justify-center items-center space-x-8">
-                <div className="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-full flex items-center justify-center animate-pulse">
-                  <div className="w-6 h-6 bg-white rounded-full"></div>
-                </div>
-                <div className="w-2 h-0.5 bg-green-500"></div>
-                <div className="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center">
-                  <div className="w-6 h-6 bg-white rounded-full"></div>
-                </div>
-                <div className="w-2 h-0.5 bg-blue-500"></div>
-                <div className="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center">
-                  <div className="w-6 h-6 bg-white rounded-full"></div>
-                </div>
-              </div>
-            </div>
 
             {/* Message Interface */}
             <div className="space-y-3">
